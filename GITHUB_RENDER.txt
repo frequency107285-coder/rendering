@@ -1,0 +1,4 @@
+1. github.com par naya repository banao (Public = free unlimited minutes; Private = 2000 free min/month).
+2. Is folder ki saari files upload karo (node_modules aur out ke bina). .github folder zaroor jaye.
+3. Repo me: Actions tab -> "Render video" -> Run workflow.
+4. 16 machines ek saath render karte hain, phir "final-video" artifact me video.mp4 milta hai. Download karo.

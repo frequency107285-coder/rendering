@@ -1,0 +1,792 @@
+[
+{
+"text": "One",
+"start": 0.0,
+"end": 0.2
+},
+{
+"text": "duck",
+"start": 0.22,
+"end": 0.49
+},
+{
+"text": "grows",
+"start": 0.52,
+"end": 0.86
+},
+{
+"text": "taller",
+"start": 0.89,
+"end": 1.3
+},
+{
+"text": "than",
+"start": 1.34,
+"end": 1.61
+},
+{
+"text": "a",
+"start": 1.64,
+"end": 1.71
+},
+{
+"text": "child.",
+"start": 1.71,
+"end": 2.12
+},
+{
+"text": "One",
+"start": 2.59,
+"end": 2.78
+},
+{
+"text": "dives",
+"start": 2.8,
+"end": 3.11
+},
+{
+"text": "for",
+"start": 3.14,
+"end": 3.33
+},
+{
+"text": "shellfish.",
+"start": 3.35,
+"end": 3.97
+},
+{
+"text": "One",
+"start": 4.67,
+"end": 4.87
+},
+{
+"text": "hunts",
+"start": 4.89,
+"end": 5.23
+},
+{
+"text": "its",
+"start": 5.27,
+"end": 5.47
+},
+{
+"text": "own",
+"start": 5.49,
+"end": 5.69
+},
+{
+"text": "cousins.",
+"start": 5.71,
+"end": 6.25
+},
+{
+"text": "All",
+"start": 6.31,
+"end": 6.46
+},
+{
+"text": "of",
+"start": 6.48,
+"end": 6.58
+},
+{
+"text": "them",
+"start": 6.59,
+"end": 6.78
+},
+{
+"text": "come",
+"start": 6.81,
+"end": 7.0
+},
+{
+"text": "from",
+"start": 7.03,
+"end": 7.22
+},
+{
+"text": "just",
+"start": 7.25,
+"end": 7.44
+},
+{
+"text": "two",
+"start": 7.47,
+"end": 7.61
+},
+{
+"text": "ducks.",
+"start": 7.63,
+"end": 7.93
+},
+{
+"text": "One",
+"start": 8.41,
+"end": 8.6
+},
+{
+"text": "drake.",
+"start": 8.63,
+"end": 9.02
+},
+{
+"text": "One",
+"start": 9.45,
+"end": 9.72
+},
+{
+"text": "hen.",
+"start": 9.75,
+"end": 10.12
+},
+{
+"text": "This",
+"start": 10.54,
+"end": 10.64
+},
+{
+"text": "is",
+"start": 10.65,
+"end": 10.7
+},
+{
+"text": "what",
+"start": 10.7,
+"end": 10.8
+},
+{
+"text": "happens",
+"start": 10.81,
+"end": 10.99
+},
+{
+"text": "when",
+"start": 11.01,
+"end": 11.11
+},
+{
+"text": "you",
+"start": 11.12,
+"end": 11.19
+},
+{
+"text": "leave",
+"start": 11.2,
+"end": 11.33
+},
+{
+"text": "them",
+"start": 11.34,
+"end": 11.44
+},
+{
+"text": "alone",
+"start": 11.45,
+"end": 11.58
+},
+{
+"text": "on",
+"start": 11.59,
+"end": 11.64
+},
+{
+"text": "an",
+"start": 11.64,
+"end": 11.69
+},
+{
+"text": "island",
+"start": 11.7,
+"end": 11.85
+},
+{
+"text": "for",
+"start": 11.87,
+"end": 11.94
+},
+{
+"text": "50",
+"start": 11.95,
+"end": 12.0
+},
+{
+"text": "million",
+"start": 12.0,
+"end": 12.18
+},
+{
+"text": "years.",
+"start": 12.2,
+"end": 12.35
+},
+{
+"text": "A",
+"start": 12.36,
+"end": 12.42
+},
+{
+"text": "storm",
+"start": 12.42,
+"end": 12.69
+},
+{
+"text": "drops",
+"start": 12.72,
+"end": 12.98
+},
+{
+"text": "them",
+"start": 13.01,
+"end": 13.23
+},
+{
+"text": "on",
+"start": 13.25,
+"end": 13.36
+},
+{
+"text": "an",
+"start": 13.37,
+"end": 13.47
+},
+{
+"text": "empty",
+"start": 13.49,
+"end": 13.75
+},
+{
+"text": "island.",
+"start": 13.78,
+"end": 14.15
+},
+{
+"text": "No",
+"start": 14.46,
+"end": 14.87
+},
+{
+"text": "hunters.",
+"start": 14.91,
+"end": 16.55
+},
+{
+"text": "Plenty",
+"start": 17.09,
+"end": 17.44
+},
+{
+"text": "of",
+"start": 17.47,
+"end": 17.59
+},
+{
+"text": "food.",
+"start": 17.6,
+"end": 17.89
+},
+{
+"text": "Thousands",
+"start": 18.38,
+"end": 18.73
+},
+{
+"text": "of",
+"start": 18.77,
+"end": 18.85
+},
+{
+"text": "ducks",
+"start": 18.86,
+"end": 19.06
+},
+{
+"text": "now",
+"start": 19.08,
+"end": 19.2
+},
+{
+"text": "fight",
+"start": 19.21,
+"end": 19.41
+},
+{
+"text": "for",
+"start": 19.43,
+"end": 19.55
+},
+{
+"text": "the",
+"start": 19.56,
+"end": 19.68
+},
+{
+"text": "same",
+"start": 19.69,
+"end": 19.85
+},
+{
+"text": "food.",
+"start": 19.86,
+"end": 20.06
+},
+{
+"text": "You",
+"start": 20.08,
+"end": 20.17
+},
+{
+"text": "see,",
+"start": 20.18,
+"end": 20.31
+},
+{
+"text": "the",
+"start": 20.32,
+"end": 20.41
+},
+{
+"text": "winner",
+"start": 20.42,
+"end": 20.61
+},
+{
+"text": "is",
+"start": 20.63,
+"end": 20.69
+},
+{
+"text": "the",
+"start": 20.7,
+"end": 20.79
+},
+{
+"text": "one",
+"start": 20.8,
+"end": 20.89
+},
+{
+"text": "who",
+"start": 20.9,
+"end": 20.99
+},
+{
+"text": "eats",
+"start": 21.0,
+"end": 21.12
+},
+{
+"text": "something",
+"start": 21.14,
+"end": 21.41
+},
+{
+"text": "different.",
+"start": 21.44,
+"end": 21.75
+},
+{
+"text": "Some",
+"start": 22.18,
+"end": 22.61
+},
+{
+"text": "stay",
+"start": 22.66,
+"end": 23.09
+},
+{
+"text": "in",
+"start": 23.14,
+"end": 23.35
+},
+{
+"text": "the",
+"start": 23.38,
+"end": 23.7
+},
+{
+"text": "forest.",
+"start": 23.73,
+"end": 24.49
+},
+{
+"text": "No",
+"start": 25.14,
+"end": 25.22
+},
+{
+"text": "hunters,",
+"start": 25.23,
+"end": 25.55
+},
+{
+"text": "so",
+"start": 25.58,
+"end": 25.66
+},
+{
+"text": "they",
+"start": 25.67,
+"end": 25.83
+},
+{
+"text": "stop",
+"start": 25.85,
+"end": 26.01
+},
+{
+"text": "flying.",
+"start": 26.02,
+"end": 26.3
+},
+{
+"text": "Legs",
+"start": 26.85,
+"end": 27.58
+},
+{
+"text": "grow.",
+"start": 27.66,
+"end": 28.56
+},
+{
+"text": "Meet",
+"start": 28.97,
+"end": 29.19
+},
+{
+"text": "the",
+"start": 29.21,
+"end": 29.38
+},
+{
+"text": "Moa",
+"start": 29.4,
+"end": 29.56
+},
+{
+"text": "Duck.",
+"start": 29.58,
+"end": 29.85
+},
+{
+"text": "Taller",
+"start": 30.23,
+"end": 30.7
+},
+{
+"text": "than",
+"start": 30.75,
+"end": 31.07
+},
+{
+"text": "a",
+"start": 31.1,
+"end": 31.18
+},
+{
+"text": "child.",
+"start": 31.19,
+"end": 31.66
+},
+{
+"text": "Real",
+"start": 31.72,
+"end": 31.85
+},
+{
+"text": "proof:",
+"start": 31.87,
+"end": 32.08
+},
+{
+"text": "Hawaii's",
+"start": 32.1,
+"end": 32.37
+},
+{
+"text": "giant",
+"start": 32.41,
+"end": 32.58
+},
+{
+"text": "flightless",
+"start": 32.6,
+"end": 32.94
+},
+{
+"text": "ducks.",
+"start": 32.98,
+"end": 33.19
+},
+{
+"text": "Others",
+"start": 33.21,
+"end": 33.63
+},
+{
+"text": "take",
+"start": 33.68,
+"end": 33.96
+},
+{
+"text": "to",
+"start": 33.99,
+"end": 34.13
+},
+{
+"text": "the",
+"start": 34.15,
+"end": 34.36
+},
+{
+"text": "sea.",
+"start": 34.39,
+"end": 34.67
+},
+{
+"text": "Meet",
+"start": 34.7,
+"end": 35.02
+},
+{
+"text": "the",
+"start": 35.05,
+"end": 35.29
+},
+{
+"text": "Reef",
+"start": 35.31,
+"end": 35.63
+},
+{
+"text": "Diver.",
+"start": 35.66,
+"end": 36.14
+},
+{
+"text": "Its",
+"start": 36.44,
+"end": 36.56
+},
+{
+"text": "bill",
+"start": 36.57,
+"end": 36.73
+},
+{
+"text": "crushes",
+"start": 36.75,
+"end": 37.04
+},
+{
+"text": "shellfish.",
+"start": 37.07,
+"end": 37.47
+},
+{
+"text": "Real",
+"start": 37.82,
+"end": 38.2
+},
+{
+"text": "proof:",
+"start": 38.24,
+"end": 38.8
+},
+{
+"text": "eider",
+"start": 38.87,
+"end": 39.34
+},
+{
+"text": "ducks.",
+"start": 39.39,
+"end": 39.95
+},
+{
+"text": "But",
+"start": 40.25,
+"end": 40.32
+},
+{
+"text": "here's",
+"start": 40.32,
+"end": 40.46
+},
+{
+"text": "the",
+"start": 40.47,
+"end": 40.54
+},
+{
+"text": "part",
+"start": 40.54,
+"end": 40.63
+},
+{
+"text": "nobody",
+"start": 40.64,
+"end": 40.77
+},
+{
+"text": "expects.",
+"start": 40.79,
+"end": 40.97
+},
+{
+"text": "One",
+"start": 41.28,
+"end": 41.51
+},
+{
+"text": "group",
+"start": 41.54,
+"end": 41.92
+},
+{
+"text": "turns",
+"start": 41.96,
+"end": 42.35
+},
+{
+"text": "hunter.",
+"start": 42.39,
+"end": 42.93
+},
+{
+"text": "Meet",
+"start": 43.42,
+"end": 43.69
+},
+{
+"text": "the",
+"start": 43.72,
+"end": 43.91
+},
+{
+"text": "Fang",
+"start": 43.94,
+"end": 44.2
+},
+{
+"text": "Duck.",
+"start": 44.23,
+"end": 44.56
+},
+{
+"text": "It",
+"start": 45.13,
+"end": 45.22
+},
+{
+"text": "hunts",
+"start": 45.23,
+"end": 45.46
+},
+{
+"text": "its",
+"start": 45.49,
+"end": 45.62
+},
+{
+"text": "own",
+"start": 45.64,
+"end": 45.78
+},
+{
+"text": "cousins.",
+"start": 45.79,
+"end": 46.16
+},
+{
+"text": "Three",
+"start": 46.43,
+"end": 47.26
+},
+{
+"text": "species.",
+"start": 47.36,
+"end": 48.69
+},
+{
+"text": "One",
+"start": 49.06,
+"end": 49.25
+},
+{
+"text": "family.",
+"start": 49.27,
+"end": 49.7
+},
+{
+"text": "None",
+"start": 50.14,
+"end": 50.34
+},
+{
+"text": "can",
+"start": 50.36,
+"end": 50.51
+},
+{
+"text": "breed",
+"start": 50.52,
+"end": 50.77
+},
+{
+"text": "with",
+"start": 50.8,
+"end": 50.99
+},
+{
+"text": "each",
+"start": 51.02,
+"end": 51.21
+},
+{
+"text": "other",
+"start": 51.23,
+"end": 51.48
+},
+{
+"text": "anymore.",
+"start": 51.51,
+"end": 51.9
+},
+{
+"text": "And",
+"start": 52.26,
+"end": 52.43
+},
+{
+"text": "most",
+"start": 52.44,
+"end": 52.66
+},
+{
+"text": "people",
+"start": 52.68,
+"end": 53.01
+},
+{
+"text": "haven't",
+"start": 53.04,
+"end": 53.42
+},
+{
+"text": "even",
+"start": 53.46,
+"end": 53.68
+},
+{
+"text": "noticed",
+"start": 53.7,
+"end": 54.08
+},
+{
+"text": "yet.",
+"start": 54.12,
+"end": 54.34
+}
+]
