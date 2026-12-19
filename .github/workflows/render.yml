@@ -6,7 +6,7 @@ on:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
@@ -24,8 +24,8 @@ jobs:
           if [ $END -gt 1631 ]; then END=1631; fi
           mkdir -p out
           npx remotion render Video out/chunk-$(printf %02d ${{ matrix.chunk }}).mp4 \
-            --frames=$START-$END --gl=angle --concurrency=1 --muted \
-            --codec=h264 --crf=23 --timeout=120000
+            --frames=$START-$END --gl=angle-swiftshader --concurrency=1 --muted \
+            --codec=h264 --crf=23 --timeout=180000
       - uses: actions/upload-artifact@v4
         with:
           name: chunk-${{ matrix.chunk }}
