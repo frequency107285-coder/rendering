@@ -6,26 +6,26 @@ on:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
-        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+        chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - run: npm ci
-      - name: Render this chunk (102 frames each, 1632 total)
+      - name: Render this chunk (51 frames each, 1632 total)
         run: |
-          START=$(( ${{ matrix.chunk }} * 102 ))
-          END=$(( START + 101 ))
+          START=$(( ${{ matrix.chunk }} * 51 ))
+          END=$(( START + 50 ))
           if [ $END -gt 1631 ]; then END=1631; fi
           mkdir -p out
           npx remotion render Video out/chunk-$(printf %02d ${{ matrix.chunk }}).mp4 \
-            --frames=$START-$END --gl=swangle --concurrency=2 --muted \
-            --codec=h264 --timeout=300000
+            --frames=$START-$END --gl=angle --concurrency=1 --muted \
+            --codec=h264 --crf=23 --timeout=120000
       - uses: actions/upload-artifact@v4
         with:
           name: chunk-${{ matrix.chunk }}
