@@ -24,7 +24,7 @@ jobs:
           if [ $END -gt 1631 ]; then END=1631; fi
           mkdir -p out
           npx remotion render Video out/chunk-$(printf %02d ${{ matrix.chunk }}).mp4 \
-            --frames=$START-$END --gl=angle-swiftshader --concurrency=1 --muted \
+            --frames=$START-$END --gl=swangle --concurrency=1 --muted \
             --codec=h264 --crf=23 --timeout=180000
       - uses: actions/upload-artifact@v4
         with:
